@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firestore To-Do</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .task-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .completed {
+            text-decoration: line-through;
+            color: gray;
+        }
+
+        button {
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>My Tasks</h1>
+
+    <div id="add-task">
+        <input type="text" id="task-input" placeholder="Type a task here...">
+        <button type="button" id="add-btn">Add Task</button>
+    </div>
+
+    <ul id="task-list"></ul>
+
+    <script type="module" src="/Cloud-Databases/firebaseConfig.js"></script>
+    <script type="module" src="/Cloud-Databases/app.js"></script>
+</body>
+
+</html>
